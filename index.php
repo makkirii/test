@@ -28,9 +28,11 @@
             <option value="female">Женский</option>
         </select>
         <button type="submit">Сохранить</button>
-        <label>
-            <input id="cb_consent" name="consent" type="checkbox">Создавая учетную запись, вы соглашаетесь с нашим Условием и конфенденциальностью.
-        </label>
+
+        <div class="agreement">
+    <input type="checkbox" id="agreement" name="agreement" required>
+    <label for="agreement">Создавая учетную запись, вы соглашаетесь с нашим Условием и конфиденциальностью.</label>
+</div>
     </form>
 </body>
 </html>

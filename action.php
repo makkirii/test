@@ -1,5 +1,5 @@
 <?php
-    $first_name = !empty($_POST['first_name']) ? $_POST['first_name'] : 'Фамилия не введена!';
+    $first_name = !empty($_POST['first_name']) ? $_POST['first_name'] : 'Имя не введено!';
     $email = !empty($_POST['email']) ? $_POST['email'] : 'Почта не введена!';
     $password = !empty($_POST['password']) ? $_POST['password'] : 'Пароль не введён!';
     $password_again = !empty($_POST['password_again']) ? $_POST['password_again'] : 'Пароль не подтвержден!';
@@ -9,7 +9,7 @@
         echo "Пароли не совпадают!!";
         exit;
     }
-    if($first_name == 'Лобова' and $password == '12345'){
+    if($first_name == 'Катя' and $password == '12345'){
         require('calculate.html');
     }
     else{
