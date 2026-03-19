@@ -1,71 +1,38 @@
-<?php
-echo "Задание 1 <br>";
-function upper($s)
-{
-    return ucwords($s);
-}
-$a = ['a', 'b', 'c', 'd', 'e'];
-$b = array_map('upper', $a);
-print_r($b);
-echo "<br> Задание 2 <br>";
-echo $a[count($a) - 1];
-echo "<br> Задание 3 <br>";
-$m = [1, 2, 4, 5, 6, 7];
-$key = array_search(3, $m);
-if ($key != null)
-    echo "Есть элемент со значением 3. Его индекс: $key";
-else echo 'Нет элемента со значением три!';
-echo "<br> Задание 4 <br>";
-$first = [1, 2, 3];
-$second = ['a', 'b', 'c'];
-$itog = array_merge($first, $second);
-print_r($itog);
-echo "<br> Задание 5 <br>";
-$numb = [1, 2, 3, 4, 5];
-$result = array_slice($numb, 1, 3);
-print_r($result);
-echo "<br> Задание 6 <br>";
-$massiv = ['a' => 1, 'b' => 2, 'c' => 3];
-$keys = array_keys($massiv);
-$values = array_values($massiv);
-print_r($keys);
-print_r($values);
-echo "<br> Задание 7 <br>";
-$res = array_combine($second, $first);
-print_r($res);
-echo "<br> Задание 8 <br>";
-$number8 = ['a', '-', 'b', '-', 'c', '-', 'd'];
-$otvet = array_search('-', $number8);
-echo "Позиция первого элемента '-': $otvet";
-echo "<br> Задание 9 <br>";
-$number9 = ['3'=>'a', '1'=>'c', '2'=>'e', '4'=>'b'];
-$m1 = $number9;
-asort($m1);
-echo 'Сортировка по значениям: <br>';
-print_r($m1);
-$m2 = $number9;
-ksort($m2);
-echo '<br>Сортировка по ключам: <br>';
-print_r($m2);
-$m3 = $number9;
-arsort($m3);
-echo '<br>Сортировка в обратном порядке значений: <br>';
-print_r($m3);
-$m4 = $number9;
-krsort($m4);
-echo '<br>Сортировка в обратном порядке ключей: <br>';
-print_r($m4);
-echo "<br> Задание 10 <br>";
-$zadanie10 = '1234567890';
-$str = str_split($zadanie10);
-$summ = array_sum($str);
-echo $summ;
-echo "<br> Задание 11 <br>";
-$zadanie11 = array_fill(0, 10, 'x');
-print_r($zadanie11);
-echo "<br> Задание 12 <br>";
-$mas1 = [1, 2, 3, 4, 5];
-$mas2 = [3, 4, 5, 6, 7];
-$mas3 = array_intersect($mas1, $mas2);
-print_r($mas3);
-?>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="action.php" method="POST">
+        <h1>Регистрация</h1>
+
+        <label for="first_name">Имя:</label>
+        <input id="first_name" name="first_name" type="text" placeholder="Введите своё имя" required>
+
+        <label for="email">Почта:</label>
+        <input id="email" name="email" type="email" placeholder="name@example.ru" required>
+
+        <label for="password">Пароль:</label>
+        <input id="password" name="password" type="password" placeholder="Введите пароль" required>
+
+        <label for="password_again">Подтвердите пароль:</label>
+        <input id="password_again" name="password_again" type="password" placeholder="Повторите пароль" required>
+
+        <label for="gender">Пол:</label>
+        <select id="gender" name="gender">
+            <option value="male">Мужской</option>
+            <option value="female">Женский</option>
+        </select>
+        <button type="submit">Сохранить</button>
+
+        <div class="agreement">
+    <input type="checkbox" id="agreement" name="agreement" required>
+    <label for="agreement">Создавая учетную запись, вы соглашаетесь с нашим Условием и конфиденциальностью.</label>
+</div>
+    </form>
+</body>
+</html>
