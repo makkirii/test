@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <form action="index.php" method="POST">
+    <form action="action.php" method="POST">
         <h1>Регистрация</h1>
 
         <label for="first_name">Имя:</label>

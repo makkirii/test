@@ -10,7 +10,8 @@
         exit;
     }
     if($first_name == 'Лобова' and $password == '12345'){
-        require('calculate.html');
+        header('Location: calculate.php');
+        exit;
     }
     else{
         echo "Неправильно!!!";
